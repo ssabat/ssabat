@@ -1,16 +1,22 @@
-## Hi there 👋
+# Sunil Sabat
 
-<!--
-**ssabat/ssabat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I use GitHub to explore AI, cloud technologies, and software engineering, and
+to share what I learn with the community.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Fine-tune a transformer with LoRA](https://github.com/ssabat/finetuneaimodel) —
+  a small local fine-tuning example using Transformers, PEFT, and Accelerate.
+- [Transfer Guard](https://github.com/ssabat/transferguard) —
+  an explainable wire-transfer policy simulator with optional AWS Bedrock.
+- [AWS Performance Optimizer](https://github.com/ssabat/awsperformanceoptimization) —
+  a performance engineering agent with an AWS Well-Architected precheck.
+- [QNX Robotic Control Loop](https://github.com/ssabat/qnxroboticloop) —
+  an educational C simulation of a timer-driven robotic control loop.
+- [CustomerUpSell](https://github.com/ssabat/customerupsell) —
+  an event-driven recommendation example using AWS serverless services.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sunilsabat) ·
+[All repositories](https://github.com/ssabat?tab=repositories)
